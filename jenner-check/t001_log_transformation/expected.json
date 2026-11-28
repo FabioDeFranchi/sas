@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-11-28T11:29:18.145657Z",
+  "_captured_run_id": "r_01ac63b1101b42a68031f22737b3e512",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.DADOS has 1000 observations and 2 variables.",
+    "NOTE: PROC SGPLOT data=WORK.DADOS"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

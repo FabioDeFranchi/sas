@@ -1,0 +1,44 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /*gerando dados de exemplo*/
+5          data dados;
+6
+7          call streaminit(1);
+8
+9          	do i=1 to 1000;
+10         		x = RAND('LOGNormal', 13, 0.6);
+11         		y = log(x);
+12
+13         		output;
+14         	end;
+15
+16         	drop i;
+17         run;
+NOTE: DATA WORK.DADOS
+
+
+NOTE: The data set WORK.DADOS has 1000 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+18
+19         proc sgplot data=work.dados;
+20            histogram x ;
+21            density x;
+22            xaxis label="Preço";
+23         run;
+NOTE: PROC SGPLOT data=WORK.DADOS
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+24
+25         proc sgplot data=work.dados;
+26            histogram y ;
+27            density y;
+28            xaxis label="Log do Preço";
+29         run;
+NOTE: PROC SGPLOT data=WORK.DADOS
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot1.svg
+30
