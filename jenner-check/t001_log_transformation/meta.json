@@ -1,0 +1,1 @@
+{"bundle":"t001_log_transformation","source_file":"Math/log_transformation.sas","source_blob_sha":"764933ef1f033a99c82ef01b4f41c3b2be9c16c6","source_commit":"f5174b2fbcdf363492e79e47a8d93ca9b638581a","notes":"Simulates 1000 lognormal prices and plots histogram+density of x and log(x) with PROC SGPLOT; script is unmodified, no input data needed."}
